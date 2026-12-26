@@ -1,0 +1,5 @@
+pack-files/logs/
+pack-files/setup.lock
+pack-files/managed-clone
+pack-files/clone.*/
+pack-files/.download.*/
