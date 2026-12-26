@@ -38,7 +38,7 @@ Pick one in **PengVIn Launcher**. These are starting points and haven't been tun
 | `balanced` | Series X graphics. Picked for you on cards with 10 GB or more |
 | `quality` | Series X graphics with a sharper picture, for the fastest cards |
 
-The pack installs PengVIn's newest nightly (test build). To update later, close PengVIn and run START-HERE again. That also puts the pack's own settings back, after saving a copy of yours.
+The pack installs PengVIn's newest nightly (test build). You can update later from inside PengVIn Launcher, which keeps your own settings. Or close PengVIn and run START-HERE again, which also puts the pack's settings back after saving a copy of yours.
 
 ## If something goes wrong
 
@@ -58,9 +58,14 @@ Radicle is peer-to-peer, so while it's running your PC may share PengVIn's publi
 
 ## What has been tested
 
-Checked on Ubuntu 24.04, on a computer with no graphics card: the build tools install, Radicle starts, and the pack's checks and Steam shortcuts work. Building PengVIn itself is still being tested.
+On Ubuntu 24.04, on computers with no graphics card:
 
-**Not tested:** downloading through Radicle on Ubuntu, building the graphics driver, preparing the shaders, and the game itself.
+- The build tools install, and PengVIn builds and starts
+- The AMD graphics driver builds
+- PengVIn accepts all three presets
+- The Steam shortcuts are added
+
+**Not tested:** the whole Radicle download, preparing the shaders, starting it from Ubuntu's desktop, and the game itself. Those need a real Ubuntu PC with an AMD card.
 
 ## No affiliation
 
