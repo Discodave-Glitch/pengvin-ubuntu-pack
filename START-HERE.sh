@@ -84,7 +84,7 @@ packages=(git curl openssl openssh-client xz-utils unzip build-essential python3
   glslang-tools libvulkan-dev libasound2-dev libxkbcommon-x11-0 libx11-6 libxcursor1 libxi6 libxrandr2 libxss1 libxshmfence1 libxcb1
   libwayland-client0 libfontconfig1 libpulse0 libpipewire-0.3-0
   libxcb1-dev libxcb-randr0-dev libx11-xcb-dev libxcb-dri3-dev libxcb-present-dev libxcb-shm0-dev libxcb-sync-dev libxshmfence-dev
-  libxcb-xfixes0-dev libxrandr-dev libwayland-dev)
+  libxcb-xfixes0-dev libxrandr-dev libwayland-dev zlib1g-dev libzstd-dev libexpat1-dev libelf-dev libdrm-dev)
 have=$(dpkg-query -W -f='${db:Status-Status} ${Package}, ${Provides}\n' | sed -n 's/^installed //p' | tr ',' '\n' | awk '{print $1}')
 missing=()
 for p in "${packages[@]}"; do grep -qxF -- "$p" <<<"$have" || missing+=("$p"); done
@@ -151,7 +151,7 @@ for prof in performance balanced quality; do
     bad=$(grep -E ' (WARN|ERROR) |^error|^ *problem' <<<"$out" | grep -v ' WARN pengvin::settings::retired: ' | head -10)
     if [[ -n "$bad" ]] || ! grep -q 'display.upscaler = ' <<<"$out"; then
         echo "Profile $prof:"; echo "${bad:-$(tail -15 <<<"$out")}"; rm -f -- "$new"
-        fail "PengVIn didn't accept the settings. Your old ones are unchanged."
+        fail "PengVIn found the problem shown above, often a missing game file. Your old settings are unchanged."
     fi
     echo "  $prof OK"
 done
