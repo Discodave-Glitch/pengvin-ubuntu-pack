@@ -16,7 +16,7 @@ Sets up [PengVIn](#credits) on an Ubuntu PC in one go: the build tools it needs,
 
 ## Install
 
-1. On this page, press **Code**, then **Download ZIP**.
+1. Open the [latest release](https://github.com/Discodave-Glitch/pengvin-ubuntu-pack/releases/latest) and download **Source code (zip)**, under Assets.
 2. Right-click the zip and choose **Extract**. Don't run it from inside the zip.
 3. Open the folder, right-click **START-HERE.sh** and choose **Run as a Program**.
 4. Pick your game folder. It's the one with `game_scarlett_master.exe` directly inside it.
