@@ -1,3 +1,5 @@
+![PengVIn Packs: free setup for Steam Deck and Ubuntu. Unofficial, fan-made.](images/banner.png)
+
 # PengVIn Ubuntu Pack (TEST VERSION)
 
 Sets up [PengVIn](#credits) on an Ubuntu PC in one go: the build tools it needs, the program, its graphics driver, starting settings and the shaders.
