@@ -1,73 +1,20 @@
 ![PengVIn Packs: free setup for Steam Deck and Ubuntu. Unofficial, fan-made.](images/banner.png)
 
-# PengVIn Ubuntu Pack (TEST VERSION)
+# PengVIn Ubuntu Pack has moved
 
-Sets up [PengVIn](#credits) on an Ubuntu PC in one go: the build tools it needs, the program, its graphics driver, starting settings and the shaders.
+This pack is now part of **[PengVIn Setup](https://github.com/Discodave-Glitch/pengvin-deck-pack)**, one setup for Ubuntu and other Linux PCs, Steam Deck, Steam Machine and Legion Go. A window walks you through it.
 
-> **This is a test.** It was made from the [Deck Pack](https://github.com/Discodave-Glitch/pengvin-deck-pack). Nobody has played the game with it on Ubuntu yet, so expect problems, and please report how it goes.
+**[Download PengVIn Setup](https://github.com/Discodave-Glitch/pengvin-deck-pack/releases/latest)**, then choose **Source code (zip)**, under Assets.
 
-> **Unofficial fan-made pack. No game files are included.** You need your own legally obtained copy of the game. See [No affiliation](#no-affiliation).
+1. Extract the zip, then open the folder.
+2. Right-click **START-HERE.desktop** and choose **Allow Launching**, then double-click it. If that doesn't open it, open a terminal in the folder and run `bash START-HERE.sh`.
+3. Choose **Linux PC** and follow the window.
 
-## What you need
+**Already used this Ubuntu pack?** Use PengVIn Setup from now on. Choose **Update** to keep your settings, or **Set up again** to start fresh. Your old settings are backed up first.
 
-- **Ubuntu 24.04 or newer**, 64-bit
-- **An AMD RX 6000 series card or newer.** NVIDIA is only an early preview in PengVIn and can freeze the whole PC, so this pack doesn't set it up
-- **A processor with AVX2**, which most from the last 10 years have
-- **40 GB free** in your home folder, plus room for the game
-- **Your Ubuntu password**, to install the build tools
+> **It's still new on Ubuntu.** It hasn't been tested on a real Ubuntu PC yet, so please [report how it goes](https://github.com/Discodave-Glitch/pengvin-deck-pack/issues). NVIDIA is early testing and can freeze or restart your PC.
 
-## Install
-
-1. Open the [latest release](https://github.com/Discodave-Glitch/pengvin-ubuntu-pack/releases/latest) and download **Source code (zip)**, under Assets.
-2. Right-click the zip and choose **Extract**. Don't run it from inside the zip.
-3. Open the folder, right-click **START-HERE.sh** and choose **Run as a Program**.
-4. Pick your game folder. It's the one with `game_scarlett_master.exe` directly inside it.
-5. Type your Ubuntu password when it asks. Nothing shows while you type.
-6. If it asks for a Radicle passphrase, make one up and keep it private. Radicle is what downloads PengVIn.
-7. Leave the window open. Allow 30 minutes or more, because PengVIn and its driver are built on your PC.
-
-It's finished when it says **All done**. PengVIn then opens, and after that it's in your app menu as **PengVIn Launcher**.
-
-**No "Run as a Program" in the menu?** Right-click an empty part of the folder, choose **Open in Terminal**, then type `bash START-HERE.sh` and press Enter.
-
-## Presets
-
-Pick one in **PengVIn Launcher**. These are starting points and haven't been tuned yet.
-
-| Preset | What it does |
-|---|---|
-| `performance` | Series S graphics. Picked for you on cards with less than 10 GB |
-| `balanced` | Series X graphics. Picked for you on cards with 10 GB or more |
-| `quality` | Series X graphics with a sharper picture, for the fastest cards |
-
-The pack installs PengVIn's newest nightly (test build). You can update later from inside PengVIn Launcher, which keeps your own settings. Or close PengVIn and run START-HERE again, which also puts the pack's settings back after saving a copy of yours.
-
-## If something goes wrong
-
-- **It says STOPPED:** read the message above it, fix that, then run START-HERE again. Finished steps are skipped or safely repeated.
-- **There's a line starting `problem`:** that's the reason PengVIn gave. It's often a missing or damaged game file.
-- **Still stuck?** Open an issue here with a photo of the message, your graphics card and your Ubuntu version. Check the photo doesn't show anything private.
-
-## What it changes on your PC
-
-- Installs build tools from Ubuntu's own software sources
-- Installs Rust, Radicle and the newest PengVIn nightly in your home folder
-- Builds PengVIn's own copy of the AMD graphics driver, used only by PengVIn
-- Writes PengVIn's settings, after saving a copy of any you already have
-- Adds two Steam shortcuts if Steam came from steampowered.com or apt, after backing up your shortcut list
-
-Radicle is peer-to-peer, so while it's running your PC may share PengVIn's public source code with others.
-
-## What has been tested
-
-On Ubuntu 24.04, on computers with no graphics card:
-
-- The build tools install, and PengVIn builds and starts
-- The AMD graphics driver builds
-- PengVIn accepts all three presets
-- The Steam shortcuts are added
-
-**Not tested:** the whole Radicle download, preparing the shaders, starting it from Ubuntu's desktop, and the game itself. Those need a real Ubuntu PC with an AMD card.
+The files here are the old test version. They won't be updated.
 
 ## No affiliation
 
